@@ -1,0 +1,170 @@
+=================================================
+Waktu Masuk : 2026-06-20 20:38:02
+Method      : POST
+Headers     : Array
+(
+    [Host] => localhost:8000
+    [User-Agent] => okhttp/4.12.0
+    [Accept-Encoding] => gzip
+    [X-Request-ID] => 485bbcebce66e9f6ad087db23ea779a8
+    [X-Real-IP] => 182.8.99.127
+    [X-Forwarded-Port] => 443
+    [X-Forwarded-Scheme] => https
+    [X-Original-URI] => /test_api.php
+    [X-Scheme] => https
+    [X-Forwarded-Proto] => https
+    [X-Forwarded-Host] => 51skr3m4-8000.asse.devtunnels.ms
+    [X-Forwarded-For] => 182.8.99.127
+    [Proxy-Connection] => Keep-Alive
+    [Content-Type] => application/json; charset=utf-8
+    [Content-Length] => 38
+)
+Body        : Array
+(
+    [type] => 0
+    [nomor] => 3728215
+)
+
+=================================================
+
+=================================================
+Waktu Masuk : 2026-06-20 20:42:01
+Method      : POST
+Headers     : Array
+(
+    [Host] => localhost:8000
+    [User-Agent] => okhttp/4.12.0
+    [Accept-Encoding] => gzip
+    [X-Request-ID] => 2f66734f72f8cd5ab75b00a01b411851
+    [X-Real-IP] => 182.8.99.127
+    [X-Forwarded-Port] => 443
+    [X-Forwarded-Scheme] => https
+    [X-Original-URI] => /test_api.php
+    [X-Scheme] => https
+    [X-Forwarded-Proto] => https
+    [X-Forwarded-Host] => 51skr3m4-8000.asse.devtunnels.ms
+    [X-Forwarded-For] => 182.8.99.127
+    [Proxy-Connection] => Keep-Alive
+    [Content-Type] => application/json; charset=utf-8
+    [Content-Length] => 38
+)
+Body        : Array
+(
+    [type] => 0
+    [nomor] => 3728215
+)
+
+=================================================
+
+=================================================
+Waktu Masuk : 2026-06-20 20:44:49
+Method      : GET
+Headers     : Array
+(
+    [Accept] => text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7
+    [Host] => localhost:8000
+    [User-Agent] => Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36 Edg/149.0.0.0
+    [Accept-Encoding] => gzip, deflate, br, zstd
+    [Accept-Language] => id,en;q=0.9,en-GB;q=0.8,en-US;q=0.7,ms;q=0.6
+    [Cache-Control] => max-age=0
+    [Referer] => https://51skr3m4-8000.asse.devtunnels.ms/test_api.php
+    [X-Request-ID] => d5f3e26d6663178ec1b65c095053ed5b
+    [X-Real-IP] => 182.8.99.127
+    [X-Forwarded-Port] => 443
+    [X-Forwarded-Scheme] => https
+    [X-Original-URI] => /test_api.php
+    [X-Scheme] => https
+    [sec-ch-ua] => "Microsoft Edge";v="149", "Chromium";v="149", "Not)A;Brand";v="24"
+    [sec-ch-ua-mobile] => ?0
+    [sec-ch-ua-platform] => "Windows"
+    [DNT] => 1
+    [sec-fetch-site] => same-origin
+    [sec-fetch-mode] => navigate
+    [sec-fetch-user] => ?1
+    [sec-fetch-dest] => document
+    [priority] => u=0, i
+    [X-Forwarded-Proto] => https
+    [X-Forwarded-Host] => 51skr3m4-8000.asse.devtunnels.ms
+    [X-Forwarded-For] => 182.8.99.127
+    [Proxy-Connection] => Keep-Alive
+)
+Body        : 
+=================================================
+
+=================================================
+Waktu Masuk : 2026-06-20 20:49:00
+Method      : POST
+Headers     : Array
+(
+    [Host] => localhost:8000
+    [User-Agent] => okhttp/4.12.0
+    [Accept-Encoding] => gzip
+    [X-Request-ID] => f66c1130c465a1642a08ea84f06c8208
+    [X-Real-IP] => 182.8.99.127
+    [X-Forwarded-Port] => 443
+    [X-Forwarded-Scheme] => https
+    [X-Original-URI] => /test_api.php
+    [X-Scheme] => https
+    [X-Forwarded-Proto] => https
+    [X-Forwarded-Host] => 51skr3m4-8000.asse.devtunnels.ms
+    [X-Forwarded-For] => 182.8.99.127
+    [Proxy-Connection] => Keep-Alive
+    [Content-Type] => application/json; charset=utf-8
+    [Content-Length] => 38
+)
+Body        : Array
+(
+    [type] => 0
+    [nomor] => 3728215
+)
+
+=================================================
+
+=================================================
+Waktu Masuk : 2026-06-20 20:54:02
+Method      : GET
+Headers     : Array
+(
+    [Host] => localhost:8000
+    [User-Agent] => okhttp/4.12.0
+    [Accept-Encoding] => gzip
+    [X-Request-ID] => 5f1f8505e7eb1b0ce6b44a0c43d3a11d
+    [X-Real-IP] => 182.8.99.127
+    [X-Forwarded-Port] => 443
+    [X-Forwarded-Scheme] => https
+    [X-Original-URI] => /test_api.php
+    [X-Scheme] => https
+    [X-Forwarded-Proto] => https
+    [X-Forwarded-Host] => 51skr3m4-8000.asse.devtunnels.ms
+    [X-Forwarded-For] => 182.8.99.127
+    [Proxy-Connection] => Keep-Alive
+    [Content-Type] => application/json
+    [Content-Length] => 0
+)
+Body        : 
+=================================================
+
+=================================================
+Waktu Masuk : 2026-06-20 20:54:02
+Method      : GET
+Headers     : Array
+(
+    [Host] => localhost:8000
+    [User-Agent] => okhttp/4.12.0
+    [Accept-Encoding] => gzip
+    [X-Request-ID] => f35d99b419ac429c9439995f03160179
+    [X-Real-IP] => 182.8.99.127
+    [X-Forwarded-Port] => 443
+    [X-Forwarded-Scheme] => https
+    [X-Original-URI] => /test_api.php
+    [X-Scheme] => https
+    [X-Forwarded-Proto] => https
+    [X-Forwarded-Host] => 51skr3m4-8000.asse.devtunnels.ms
+    [X-Forwarded-For] => 182.8.99.127
+    [Proxy-Connection] => Keep-Alive
+    [Content-Type] => application/json
+    [Content-Length] => 0
+)
+Body        : 
+=================================================
+
